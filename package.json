@@ -1,0 +1,23 @@
+{
+  "name": "mini-crm",
+  "version": "1.0.0",
+  "description": "A full-stack Mini CRM built with **React + Node.js/Express + MongoDB**.   Manage leads from website contact forms, track status, add notes, and visualise your pipeline.",
+  "main": "index.js",
+  "scripts": {
+  "start": "concurrently \"cd server && npm run dev\" \"cd client && npm start\""
+},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Gayathrit-06/FUTURE_FS_02.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Gayathrit-06/FUTURE_FS_02/issues"
+  },
+  "homepage": "https://github.com/Gayathrit-06/FUTURE_FS_02#readme",
+  "dependencies": {
+    "concurrently": "^10.0.3"
+  }
+}
