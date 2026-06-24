@@ -1,57 +1,25 @@
-# LeadCRM – Client Lead Management System
+# 📋 LeadCRM — Client Lead Management System
 
-A full-stack CRM application built with React, Node.js, Express, and MongoDB to manage leads, track status, add notes, and visualize sales pipelines.
-
-## Features
-
-* Secure JWT Authentication
-* Lead Management (Create, Read, Update, Delete)
-* Lead Status Tracking (New, Contacted, Converted, Lost)
-* Search and Filter Leads
-* Notes & Follow-ups
-* Analytics Dashboard
-* Kanban Pipeline View
-* MongoDB Database Integration
+A full-stack Mini CRM to manage and convert website leads.
 
 ## Tech Stack
+`React.js` `Node.js` `Express.js` `MongoDB` `JWT`
 
-* Frontend: React, CSS
-* Backend: Node.js, Express
-* Database: MongoDB, Mongoose
-* Authentication: JWT, bcryptjs
+## Features
+- Secure admin login
+- Add, edit, delete leads
+- Status tracking (New → Contacted → Converted → Lost)
+- Follow-up notes per lead
+- Pipeline & Analytics dashboard
 
-## Installation
-
+## Setup
 ```bash
-git clone <repository-url>
-cd mini-crm
-npm install
-```
-
-Create a `.env` file:
-
-```env
-MONGO_URI=your_mongodb_connection_string
-JWT_SECRET=your_secret_key
-```
-
-Run the project:
-
-```bash
-# Backend
-cd server
-npm run dev
-
-# Frontend
-cd client
+cd server && npm install
+cd ../client && npm install
 npm start
 ```
+## Open browser
+http://localhost:3000
 
-## Demo Login
-
-Email: [admin@leadcrm.io](mailto:admin@leadcrm.io)
-Password: admin123
-
-## License
-
-MIT License
+## Login
+Email: `admin@leadcrm.io` | Password: `admin123`
